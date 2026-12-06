@@ -1,0 +1,11 @@
+SALESFLOW SANCARLO - NUOVA VERSIONE
+
+1) Pubblica TUTTI i file di questa cartella nello stesso repository GitHub Pages.
+2) Apri l'indirizzo GitHub Pages dal telefono Android con Chrome.
+3) Menu Chrome (⋮) > Installa app / Aggiungi a schermata Home.
+4) I dati del backup originale sono già inclusi nell'app e vengono caricati al primo avvio.
+5) Scheda Backup > Esporta backup JSON per salvare periodicamente i dati aggiornati.
+
+ATTENZIONE: non cancellare backup_iniziale.json. Non sovrascrivere l'app vecchia prima di aver verificato la nuova.
+
+Controllo backup iniziale: 106 clienti, 51 registrazioni, 3 visite extra. Totale importi registrati: 1664.54 EUR.

@@ -1,0 +1,2491 @@
+{
+  "t100": 13900,
+  "flim": 300,
+  "fidoEnabled": true,
+  "movEnabled": true,
+  "mtgt": 0,
+  "manMov": [],
+  "hol": [
+    8,
+    25,
+    26
+  ],
+  "day": 7,
+  "fDay": 0,
+  "fFlg": "all",
+  "strGoal": 100,
+  "strMode": "day",
+  "expCli": "c40",
+  "expMeseDay": null,
+  "meseFilter": "all",
+  "triage": "all",
+  "cli": [
+    {
+      "id": "c1",
+      "name": "BAR MAZZA",
+      "days": [
+        1
+      ],
+      "ord": 1,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c2",
+      "name": "SNACK BAR LANFREDI PASQUA",
+      "days": [
+        1
+      ],
+      "ord": 2,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c3",
+      "name": "MACELLERIA HALAL",
+      "days": [
+        1
+      ],
+      "ord": 3,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c4",
+      "name": "I MASANIELLI",
+      "days": [
+        1
+      ],
+      "ord": 4,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c5",
+      "name": "DI GENIALE ANTONIO",
+      "days": [
+        1
+      ],
+      "ord": 5,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c6",
+      "name": "CAFFETTERIA ACQUAVIVA",
+      "days": [
+        1
+      ],
+      "ord": 6,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c7",
+      "name": "NAMO",
+      "days": [
+        1
+      ],
+      "ord": 7,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c8",
+      "name": "ALI ZERSHAN",
+      "days": [
+        1
+      ],
+      "ord": 8,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c9",
+      "name": "STEFANO CAGNACCI",
+      "days": [
+        1
+      ],
+      "ord": 9,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c10",
+      "name": "MACELLERIA MADDALONI",
+      "days": [
+        1
+      ],
+      "ord": 10,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c11",
+      "name": "FRUTTA E VERDURA FERRARO LUCA",
+      "days": [
+        1
+      ],
+      "ord": 11,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c12",
+      "name": "ABBASS HASSAN",
+      "days": [
+        1
+      ],
+      "ord": 12,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c13",
+      "name": "ADINOLFI M.ANGELA",
+      "days": [
+        1
+      ],
+      "ord": 13,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c14",
+      "name": "SAPORI E FANTASIA",
+      "days": [
+        1
+      ],
+      "ord": 14,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c15",
+      "name": "CENTRO ANZIANI",
+      "days": [
+        1
+      ],
+      "ord": 15,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c16",
+      "name": "INTERCASERTANA",
+      "days": [
+        1
+      ],
+      "ord": 16,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c17",
+      "name": "SANTONASTASO CRISTIAN",
+      "days": [
+        1
+      ],
+      "ord": 17,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c18",
+      "name": "CAFFE GIULIO LETTIERI",
+      "days": [
+        1
+      ],
+      "ord": 18,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c19",
+      "name": "MAXI CASA SHOP",
+      "days": [
+        1
+      ],
+      "ord": 19,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c20",
+      "name": "SNOOPY 2.0",
+      "days": [
+        1
+      ],
+      "ord": 20,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c21",
+      "name": "NATURAL PANE 2",
+      "days": [
+        1
+      ],
+      "ord": 21,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c22",
+      "name": "7000 CAFFE",
+      "days": [
+        1
+      ],
+      "ord": 22,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c23",
+      "name": "GAUDIOSI TERESA",
+      "days": [
+        1
+      ],
+      "ord": 23,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c24",
+      "name": "CENTROPOLIFUNZIONALE OASI",
+      "days": [
+        1
+      ],
+      "ord": 24,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c25",
+      "name": "IL C ERA",
+      "days": [
+        1
+      ],
+      "ord": 25,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c26",
+      "name": "PLANA",
+      "days": [
+        1
+      ],
+      "ord": 26,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c27",
+      "name": "LEIRA",
+      "days": [
+        1
+      ],
+      "ord": 27,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c28",
+      "name": "BAR CALENDA",
+      "days": [
+        2
+      ],
+      "ord": 1,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c29",
+      "name": "IMNSONIA",
+      "days": [
+        2
+      ],
+      "ord": 2,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c30",
+      "name": "TAB MASTROIANNI",
+      "days": [
+        2
+      ],
+      "ord": 3,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c31",
+      "name": "RUSSO MARIO",
+      "days": [
+        2
+      ],
+      "ord": 4,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c32",
+      "name": "ARENA DI HELLAS",
+      "days": [
+        2
+      ],
+      "ord": 5,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c33",
+      "name": "CAFFE ANEMOLA",
+      "days": [
+        2
+      ],
+      "ord": 6,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c34",
+      "name": "BARBATO LAURA COFFE SHOP",
+      "days": [
+        2
+      ],
+      "ord": 7,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c35",
+      "name": "INSOLITO CLUB",
+      "days": [
+        2
+      ],
+      "ord": 8,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c36",
+      "name": "MELON 2.0",
+      "days": [
+        2
+      ],
+      "ord": 9,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c37",
+      "name": "AURORA",
+      "days": [
+        2
+      ],
+      "ord": 10,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c38",
+      "name": "LA NUOVA CAFFETTERIA",
+      "days": [
+        2
+      ],
+      "ord": 11,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c39",
+      "name": "ASD SOCCER2022",
+      "days": [
+        2
+      ],
+      "ord": 12,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c40",
+      "name": "IL BACIO",
+      "days": [
+        2
+      ],
+      "ord": 13,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c41",
+      "name": "SARTAL",
+      "days": [
+        2
+      ],
+      "ord": 14,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c42",
+      "name": "DE CRISTOFARO PASQUALE",
+      "days": [
+        2
+      ],
+      "ord": 15,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c43",
+      "name": "NICE BAR",
+      "days": [
+        2
+      ],
+      "ord": 16,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c44",
+      "name": "L OFFICINA DEI SAPORI",
+      "days": [
+        2
+      ],
+      "ord": 17,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c45",
+      "name": "GML",
+      "days": [
+        2
+      ],
+      "ord": 18,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c46",
+      "name": "TOURE GULLE",
+      "days": [
+        2
+      ],
+      "ord": 19,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c47",
+      "name": "LA PERLA DEL GRANO",
+      "days": [
+        3
+      ],
+      "ord": 1,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c48",
+      "name": "CIECI",
+      "days": [
+        3
+      ],
+      "ord": 2,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c49",
+      "name": "CP FOOD",
+      "days": [
+        3
+      ],
+      "ord": 3,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c50",
+      "name": "TARTAGLIONE GAETANO",
+      "days": [
+        3
+      ],
+      "ord": 4,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c51",
+      "name": "SCIALLA FRANCESCO",
+      "days": [
+        3
+      ],
+      "ord": 5,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c52",
+      "name": "LUIGI DI MAIO ANTICA CAFFETTERIA",
+      "days": [
+        3
+      ],
+      "ord": 6,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c53",
+      "name": "CAFFE FERMENTO",
+      "days": [
+        3
+      ],
+      "ord": 7,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c54",
+      "name": "CIRCOLO DOPO LAVORO",
+      "days": [
+        3
+      ],
+      "ord": 8,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c55",
+      "name": "MUSONE CATERINA TAB",
+      "days": [
+        3
+      ],
+      "ord": 9,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c56",
+      "name": "GRUPPO ELLEFFE",
+      "days": [
+        3
+      ],
+      "ord": 10,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c57",
+      "name": "COFFEE TALK",
+      "days": [
+        3
+      ],
+      "ord": 11,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c58",
+      "name": "BAR PASTICCERIA RUSSO GAETANO",
+      "days": [
+        3
+      ],
+      "ord": 12,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c59",
+      "name": "BAR MORETTA",
+      "days": [
+        3
+      ],
+      "ord": 13,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c60",
+      "name": "BAR K",
+      "days": [
+        3
+      ],
+      "ord": 14,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c61",
+      "name": "IL PIZZICAGNOLO",
+      "days": [
+        3
+      ],
+      "ord": 15,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c62",
+      "name": "PUNTO DI RISTORO",
+      "days": [
+        3
+      ],
+      "ord": 16,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c63",
+      "name": "CEDAL",
+      "days": [
+        3
+      ],
+      "ord": 17,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c64",
+      "name": "CAFFETTERIA PRIMAVERA",
+      "days": [
+        3
+      ],
+      "ord": 18,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c65",
+      "name": "DAAMA DISTRIBUZIONE",
+      "days": [
+        4
+      ],
+      "ord": 1,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c66",
+      "name": "KORE CAFFE",
+      "days": [
+        4
+      ],
+      "ord": 2,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c67",
+      "name": "DI FUCCIA CARMINE",
+      "days": [
+        4
+      ],
+      "ord": 3,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c68",
+      "name": "LEONETTI MARIA",
+      "days": [
+        4
+      ],
+      "ord": 4,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c69",
+      "name": "DI GIOVANNI FRANCESCO FRUTTERIA",
+      "days": [
+        4
+      ],
+      "ord": 5,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c70",
+      "name": "GRILLO ALESSANDRO LA FONTE",
+      "days": [
+        4
+      ],
+      "ord": 6,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c71",
+      "name": "MILLENIUM BAR",
+      "days": [
+        4
+      ],
+      "ord": 7,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c72",
+      "name": "ERREGGI 2",
+      "days": [
+        4
+      ],
+      "ord": 8,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c73",
+      "name": "ARGENZIANO MARIA",
+      "days": [
+        4
+      ],
+      "ord": 9,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c74",
+      "name": "DG SKATING",
+      "days": [
+        4
+      ],
+      "ord": 10,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c75",
+      "name": "SMOKE SHOP",
+      "days": [
+        4
+      ],
+      "ord": 11,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c76",
+      "name": "GAROFALO MARIA",
+      "days": [
+        4
+      ],
+      "ord": 12,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c77",
+      "name": "MARZIA CAFFE",
+      "days": [
+        5
+      ],
+      "ord": 1,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c78",
+      "name": "LA LUNA",
+      "days": [
+        5
+      ],
+      "ord": 2,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c79",
+      "name": "ATHENA CAFFE",
+      "days": [
+        5
+      ],
+      "ord": 3,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c80",
+      "name": "FISIO MICHELE",
+      "days": [
+        5
+      ],
+      "ord": 4,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c81",
+      "name": "MUNNO NICOLA",
+      "days": [
+        5
+      ],
+      "ord": 5,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c82",
+      "name": "DRINK AND MORE",
+      "days": [
+        5
+      ],
+      "ord": 6,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c83",
+      "name": "LE BON CAFFE",
+      "days": [
+        5
+      ],
+      "ord": 7,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c84",
+      "name": "SEGRETI E BUGIE 2",
+      "days": [
+        5
+      ],
+      "ord": 8,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c85",
+      "name": "OLD MARKET",
+      "days": [
+        5
+      ],
+      "ord": 9,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c86",
+      "name": "AMBROSINO GENNARO",
+      "days": [
+        5
+      ],
+      "ord": 10,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c87",
+      "name": "CASEIFICIO LA ROTONDA",
+      "days": [
+        5
+      ],
+      "ord": 11,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c88",
+      "name": "BAR LA ROTONDA",
+      "days": [
+        5
+      ],
+      "ord": 12,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c89",
+      "name": "CSRO EDO",
+      "days": [
+        5
+      ],
+      "ord": 13,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c90",
+      "name": "BAR GINEVRA",
+      "days": [
+        5
+      ],
+      "ord": 14,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c91",
+      "name": "CAFFE KENNEDY",
+      "days": [
+        5
+      ],
+      "ord": 15,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c92",
+      "name": "ALIM LA RINASCITA",
+      "days": [
+        5
+      ],
+      "ord": 16,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c93",
+      "name": "MARZANO PASQUALE TAB",
+      "days": [
+        5
+      ],
+      "ord": 17,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c94",
+      "name": "BAR BRULE",
+      "days": [
+        5
+      ],
+      "ord": 18,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c95",
+      "name": "COFFE BREAK",
+      "days": [
+        5
+      ],
+      "ord": 19,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c96",
+      "name": "COFFE BREAK 2.0",
+      "days": [
+        5
+      ],
+      "ord": 20,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c97",
+      "name": "PANIFICIO D.AMICO",
+      "days": [
+        5
+      ],
+      "ord": 21,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c98",
+      "name": "BORROZZINO ANTONIO",
+      "days": [
+        5
+      ],
+      "ord": 22,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c99",
+      "name": "TAB ANTONIO DI SANTO",
+      "days": [
+        5
+      ],
+      "ord": 23,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c100",
+      "name": "MAUDIT",
+      "days": [
+        6
+      ],
+      "ord": 1,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c101",
+      "name": "BAR COLORS",
+      "days": [
+        6
+      ],
+      "ord": 2,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c102",
+      "name": "MOGAGO",
+      "days": [
+        6
+      ],
+      "ord": 3,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c103",
+      "name": "TARTAGLIONE ANNUNZIATA",
+      "days": [
+        6
+      ],
+      "ord": 4,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c104",
+      "name": "FANTASIA DEI DOLCI",
+      "days": [
+        6
+      ],
+      "ord": 5,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c105",
+      "name": "PIMO",
+      "days": [
+        6
+      ],
+      "ord": 6,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    },
+    {
+      "id": "c1796463650248",
+      "name": "Vistoso",
+      "days": [
+        4
+      ],
+      "ord": 106,
+      "mov": false,
+      "movDone": false,
+      "fido": false,
+      "fidoAmt": 0,
+      "flags": {
+        "expo": false,
+        "banco": false,
+        "prodottiBanco": false,
+        "prodottiBancoSC": false,
+        "aperitivo": false
+      }
+    }
+  ],
+  "tx": [
+    {
+      "id": "t_demo_1",
+      "cid": "c28",
+      "day": 1,
+      "amt": 115,
+      "ex": false,
+      "not": "Classica + Rustica"
+    },
+    {
+      "id": "t_demo_2",
+      "cid": "c35",
+      "day": 1,
+      "amt": 142.5,
+      "ex": false,
+      "not": "Aperitivo + Expo"
+    },
+    {
+      "id": "t_demo_3",
+      "cid": "c42",
+      "day": 1,
+      "amt": 68.5,
+      "ex": false,
+      "not": "Vivace + Dixi"
+    },
+    {
+      "id": "t_demo_4",
+      "cid": "c47",
+      "day": 2,
+      "amt": 94,
+      "ex": false,
+      "not": "1936 + Classica"
+    },
+    {
+      "id": "t_demo_5",
+      "cid": "c52",
+      "day": 2,
+      "amt": 128,
+      "ex": false,
+      "not": "Prodotti banco SC"
+    },
+    {
+      "id": "t_demo_6",
+      "cid": "c58",
+      "day": 2,
+      "amt": 83,
+      "ex": false,
+      "not": "Rustica + Haribo"
+    },
+    {
+      "id": "t_demo_7",
+      "cid": "c65",
+      "day": 3,
+      "amt": 135,
+      "ex": false,
+      "not": "Cartoni misti + Expo"
+    },
+    {
+      "id": "t_demo_8",
+      "cid": "c71",
+      "day": 3,
+      "amt": 76,
+      "ex": false,
+      "not": "Aperitivo + Vivace"
+    },
+    {
+      "id": "t_demo_9",
+      "cid": "c75",
+      "day": 3,
+      "amt": 54,
+      "ex": false,
+      "not": "Dixi + Banco"
+    },
+    {
+      "id": "t1796369396619",
+      "cid": "c77",
+      "day": 4,
+      "amt": 44.97,
+      "ex": false,
+      "not": ""
+    },
+    {
+      "id": "t1796370538704",
+      "cid": "c79",
+      "day": 4,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796372344833",
+      "cid": "c78",
+      "day": 4,
+      "amt": 33.2,
+      "ex": false,
+      "not": ""
+    },
+    {
+      "id": "t1796373336830",
+      "cid": "c80",
+      "day": 4,
+      "amt": 25.74,
+      "ex": false,
+      "not": ""
+    },
+    {
+      "id": "t1796378762135",
+      "cid": "c82",
+      "day": 4,
+      "amt": 67.64,
+      "ex": false,
+      "not": ""
+    },
+    {
+      "id": "t1796378783162",
+      "cid": "c81",
+      "day": 4,
+      "amt": 22.11,
+      "ex": false,
+      "not": ""
+    },
+    {
+      "id": "t1796378792720",
+      "cid": "c83",
+      "day": 4,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796381086386",
+      "cid": "c84",
+      "day": 4,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796381112370",
+      "cid": "c85",
+      "day": 4,
+      "amt": 48.83,
+      "ex": false,
+      "not": ""
+    },
+    {
+      "id": "t1796381116212",
+      "cid": "c86",
+      "day": 4,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796381748794",
+      "cid": "c89",
+      "day": 4,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796381751755",
+      "cid": "c90",
+      "day": 4,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796384173222",
+      "cid": "c91",
+      "day": 4,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796384191747",
+      "cid": "c92",
+      "day": 4,
+      "amt": 32.85,
+      "ex": false,
+      "not": ""
+    },
+    {
+      "id": "t1796385498884",
+      "cid": "c95",
+      "day": 4,
+      "amt": 18.9,
+      "ex": false,
+      "not": ""
+    },
+    {
+      "id": "t1796386055085",
+      "cid": "c93",
+      "day": 4,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796389353883",
+      "cid": "c99",
+      "day": 4,
+      "amt": 28,
+      "ex": false,
+      "not": ""
+    },
+    {
+      "id": "t1796389394258",
+      "cid": "c94",
+      "day": 4,
+      "amt": 50.97,
+      "ex": false,
+      "not": ""
+    },
+    {
+      "id": "t1796389878980",
+      "cid": "c87",
+      "day": 4,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796389883346",
+      "cid": "c96",
+      "day": 4,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796389888542",
+      "cid": "c97",
+      "day": 4,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796389890713",
+      "cid": "c98",
+      "day": 4,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796394576732",
+      "cid": "c45",
+      "day": 4,
+      "amt": 145.37,
+      "ex": true,
+      "not": ""
+    },
+    {
+      "id": "t1796403605286",
+      "cid": "c88",
+      "day": 4,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796411160518",
+      "cid": "c101",
+      "day": 5,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796411169514",
+      "cid": "c104",
+      "day": 5,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796415176513",
+      "cid": "c102",
+      "day": 5,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796455694853",
+      "cid": "c100",
+      "day": 5,
+      "amt": 39.6,
+      "ex": false,
+      "not": ""
+    },
+    {
+      "id": "t1796459068195",
+      "cid": "c105",
+      "day": 5,
+      "amt": 79.62,
+      "ex": false,
+      "not": ""
+    },
+    {
+      "id": "t1796461196360",
+      "cid": "c103",
+      "day": 5,
+      "amt": 23.97,
+      "ex": false,
+      "not": ""
+    },
+    {
+      "id": "t1796463686746",
+      "cid": "c1796463650248",
+      "day": 5,
+      "amt": 14,
+      "ex": true,
+      "not": ""
+    },
+    {
+      "id": "t1796469451084",
+      "cid": "c40",
+      "day": 5,
+      "amt": 92.77,
+      "ex": true,
+      "not": ""
+    },
+    {
+      "id": "t1796500058996",
+      "cid": "c4",
+      "day": 7,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796500063003",
+      "cid": "c5",
+      "day": 7,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796500069127",
+      "cid": "c6",
+      "day": 7,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796500118585",
+      "cid": "c13",
+      "day": 7,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796500122242",
+      "cid": "c15",
+      "day": 7,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796500134029",
+      "cid": "c20",
+      "day": 7,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796500142531",
+      "cid": "c23",
+      "day": 7,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796500152983",
+      "cid": "c24",
+      "day": 7,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796500155426",
+      "cid": "c25",
+      "day": 7,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    },
+    {
+      "id": "t1796500166576",
+      "cid": "c27",
+      "day": 7,
+      "amt": 0,
+      "ex": false,
+      "nulla": true,
+      "not": "Non acquistato / Visita nulla"
+    }
+  ],
+  "ex": [
+    {
+      "id": "e1796394537193",
+      "day": 4,
+      "cid": "c45"
+    },
+    {
+      "id": "e1796415200331",
+      "day": 5,
+      "cid": "c40"
+    },
+    {
+      "id": "e1796463666678",
+      "day": 5,
+      "cid": "c1796463650248"
+    }
+  ]
+}
